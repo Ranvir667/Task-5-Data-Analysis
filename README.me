@@ -1,0 +1,81 @@
+README.md  
+Python Developer Internship - Task 5: Data Analysis on CSV Files  
+
+Project Description  
+This project showcases basic data analysis skills using Python and the Pandas library. The task includes loading sales data from a CSV file, conducting simple analysis, and visualizing the results. The code features examples of common Python and Pandas concepts often found in technical interviews.  
+
+Objective  
+The main goal of this task is to:  
+
+- Analyze sales data using the Pandas library.  
+- Use a Jupyter Notebook or VS Code environment.  
+- Create a notebook or script that generates charts as a deliverable.  
+
+Tools & Technologies  
+Language: Python 3.x  
+
+Libraries:  
+
+- Pandas: For data manipulation and analysis.  
+- Matplotlib: For data visualization.  
+
+Environment: Visual Studio Code, or any other Python-compatible editor like Jupyter Notebook, Spyder, etc.  
+
+How to Run the Project  
+Follow these steps to set up the project and run the script:  
+
+1. Prerequisites  
+Make sure you have Python 3 installed on your system. You can check your version by running:  
+
+Bash  
+
+python --version  
+
+2. Install Libraries  
+Open your terminal or command prompt and install the necessary libraries using pip:  
+
+Bash  
+
+pip install pandas matplotlib  
+
+3. Run the Script  
+The script data_analysis.py is a single file that includes both the setup and the solution. It first creates a sample CSV file and then conducts the analysis.  
+
+Save all the code into a file named data_analysis.py.  
+
+Navigate to the folder containing the file in your terminal.  
+
+Run the script using the following command:  
+
+Bash  
+
+python data_analysis.py  
+
+File Structure  
+When you run the data_analysis.py script, it will generate the following files in the same folder:  
+
+- data_analysis.py: The main Python script.  
+- sample_sales_data.csv: The CSV file created by the script for analysis.  
+- sales_by_product_bar_chart.png: A bar chart showing total sales by product from the task solution.  
+- sales_by_product_interview_chart.png: A second bar chart demonstrating chart creation from the interview questions section.  
+
+Key Concepts Covered  
+The data_analysis.py script covers the following concepts:  
+
+- Basic Python: for loops, dictionaries.  
+- Pandas:  
+  - Reading a CSV file (pd.read_csv).  
+  - DataFrames.  
+  - Grouping data (.groupby()).  
+  - Filtering rows based on a condition.  
+  - Using label-based (.loc[]) and integer-based (.iloc[]) indexing.  
+  - Inspecting data (.head()).  
+  - Handling missing data (pd.NA / NaN).  
+  - Configuration options (pd.set_option).  
+
+- Matplotlib:  
+  - Creating basic plots from a DataFrame (.plot(kind='bar')).  
+  - Adding titles, labels, and saving figures.  
+
+Expected Output  
+When the script runs, you will see text output in your terminal showing the results of each step. Additionally, the sample_sales_data.csv file and two PNG image files will be created in your project folder.
